@@ -14,5 +14,7 @@ List of currently known Dataverse installations in Belgium##
 | UCLouvain | https://dataverse.uclouvain.be/ | https://uclouvain.be/en/digital-university/rdm/uclouvain-repository-dataverse.html | [to be supplied] | Live | No |
 | ULiège |  |  | Live | Yes |
 | UMons |  |  | In Development |
+| ... |  |  |  |
+
 
 If your installation is missing. Please enter or add onto this list or drop your information in the Zulip chat, so an admin can add it onto this list.
