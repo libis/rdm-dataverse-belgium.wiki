@@ -6,7 +6,7 @@ The Dataverse Belgium community was started to share and exchange experiences an
 List of currently known Dataverse installations in Belgium## 
 
 | Institution Name  | URL | About page | Point of Contact | Status | Reviews enabled |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | KU Leuven  | https://rdr.kuleuven.be  | https://www.kuleuven.be/rdm/en/rdr | rdr@kuleuven.be| Live | Yes |
 | SODHA | https://www.sodha.be/ | https://www.sodha.be/guide/Home.html | [to be supplied] | Live | Yes |
 | UCLouvain | https://dataverse.uclouvain.be/ | https://uclouvain.be/en/digital-university/rdm/uclouvain-repository-dataverse.html | [to be supplied] | Live | No |
