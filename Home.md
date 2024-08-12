@@ -2,6 +2,8 @@ Welcome to the rdm-dataverse-belgium wiki!
 
 The Dataverse Belgium community was started to share and exchange experiences and information between Belgium [Dataverse](https://dataverse.org/) installations.
 
+The community is organized in a Zulip community and uses GitHub wiki as its knowledge base to register relevant information.
+
 ***
 List of currently known Dataverse installations in Belgium## 
 
