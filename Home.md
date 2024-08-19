@@ -5,7 +5,7 @@ The community is organized in a Zulip community (https://dataverse-belgium.zulip
 
 ***
 # Dataverse Installations in Belgium
-List of currently known Dataverse installations in Belgium## 
+Alphabetical list of currently known Dataverse installations in Belgium## 
 
 | Institution Name  | URL | About page | Point of Contact | Status | Reviews enabled |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
