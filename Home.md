@@ -3,6 +3,8 @@ The Dataverse Belgium community was started to share and exchange experiences an
 
 The community is organized in a Zulip community (https://dataverse-belgium.zulipchat.com/) and uses this GitHub wiki as its knowledge base to register relevant information.
 
+For any questions related to this community, you can contact rdr@kuleuven.be
+
 ***
 # Dataverse Installations in Belgium
 Alphabetical list of currently known Dataverse installations in Belgium## 
